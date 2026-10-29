@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+dist/
+build/
+
+# Generated data: never commit traces, logs, or datasets
+data/
+logs/
+*.jsonl
+results/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store

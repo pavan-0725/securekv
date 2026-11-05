@@ -11,9 +11,16 @@ dependencies = ["cryptography>=42"]
 
 [project.optional-dependencies]
 dev = ["pytest>=8"]
+# jinja2: transformers needs it for apply_chat_template but does not install it
+traces = ["transformers>=4.40", "jinja2>=3.1", "pyyaml>=6"]
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/securekv"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["src", "."]
+markers = [
+    "network: needs internet access (e.g. downloads a tokenizer); run with -m network",
+]
+addopts = "-m 'not network'"

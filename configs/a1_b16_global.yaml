@@ -1,0 +1,20 @@
+# A1 run: B = 16, global domains (plan T11; Proposal §8.2, §8.3).
+# Keys map 1:1 onto securekv.params.RunConfig; unknown keys are errors.
+# All six A1 configs share model, dataset, size and seed, and differ only in
+# block_size and granularity.
+#
+# Run:  python -m traces.generate --config configs/a1_b16_global.yaml \
+#           --num-layers 24 --num-kv-heads 2 --head-dim 64 --dtype-bytes 2
+# (Qwen2.5-0.5B-Instruct architecture, bf16; only used to report the real |v|.)
+name: a1_b16_global
+model_id: Qwen/Qwen2.5-0.5B-Instruct
+tokenizer_name: Qwen/Qwen2.5-0.5B-Instruct
+block_size: 16
+granularity: global
+label_scheme: keyed
+decode_store: end
+value_size: 64
+dataset: data/sharegpt_multiturn.jsonl
+n_conversations: 1000
+n_orgs: 20
+seed: 0

@@ -1,0 +1,10 @@
+.venv/
+.uv-cache/
+.model-cache/
+__pycache__/
+.ruff_cache/
+
+/TALKING_POINTS.md
+.mpl-cache/
+
+/output/SecureKV_December.zip

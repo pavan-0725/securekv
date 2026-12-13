@@ -1,0 +1,586 @@
+[
+  {
+    "continuations_at_shared_prefix": 2,
+    "padding_capacity": 2,
+    "plaintext_record_bytes": 4157,
+    "encrypted_record_bytes": 4185,
+    "configurations": {
+      "dictionary": {
+        "hits": 10,
+        "lookups": 13,
+        "hit_rate": 0.7692307692307693,
+        "recovered_bytes_match": true,
+        "stored_bytes": 16740,
+        "bytes_on_hits": 41850,
+        "fetched_bytes": 41850,
+        "records_on_hits": 10,
+        "records_on_first_misses": 0,
+        "bytes_on_first_misses": 0,
+        "true_list_size_to_response_counts": {},
+        "stored_bytes_ratio": 1.0,
+        "fetched_bytes_ratio": 1.0
+      },
+      "multimap": {
+        "hits": 10,
+        "lookups": 13,
+        "hit_rate": 0.7692307692307693,
+        "recovered_bytes_match": true,
+        "stored_bytes": 16740,
+        "bytes_on_hits": 58590,
+        "fetched_bytes": 71145,
+        "records_on_hits": 14,
+        "records_on_first_misses": 3,
+        "bytes_on_first_misses": 12555,
+        "true_list_size_to_response_counts": {
+          "0": [
+            0
+          ],
+          "1": [
+            1
+          ],
+          "2": [
+            2
+          ]
+        },
+        "stored_bytes_ratio": 1.0,
+        "fetched_bytes_ratio": 1.7
+      },
+      "padded": {
+        "hits": 10,
+        "lookups": 13,
+        "hit_rate": 0.7692307692307693,
+        "recovered_bytes_match": true,
+        "stored_bytes": 25110,
+        "bytes_on_hits": 83700,
+        "fetched_bytes": 100440,
+        "records_on_hits": 20,
+        "records_on_first_misses": 4,
+        "bytes_on_first_misses": 16740,
+        "true_list_size_to_response_counts": {
+          "0": [
+            0
+          ],
+          "1": [
+            2
+          ],
+          "2": [
+            2
+          ]
+        },
+        "stored_bytes_ratio": 1.5,
+        "fetched_bytes_ratio": 2.4
+      }
+    }
+  },
+  {
+    "continuations_at_shared_prefix": 2,
+    "padding_capacity": 4,
+    "plaintext_record_bytes": 4157,
+    "encrypted_record_bytes": 4185,
+    "configurations": {
+      "dictionary": {
+        "hits": 10,
+        "lookups": 13,
+        "hit_rate": 0.7692307692307693,
+        "recovered_bytes_match": true,
+        "stored_bytes": 16740,
+        "bytes_on_hits": 41850,
+        "fetched_bytes": 41850,
+        "records_on_hits": 10,
+        "records_on_first_misses": 0,
+        "bytes_on_first_misses": 0,
+        "true_list_size_to_response_counts": {},
+        "stored_bytes_ratio": 1.0,
+        "fetched_bytes_ratio": 1.0
+      },
+      "multimap": {
+        "hits": 10,
+        "lookups": 13,
+        "hit_rate": 0.7692307692307693,
+        "recovered_bytes_match": true,
+        "stored_bytes": 16740,
+        "bytes_on_hits": 58590,
+        "fetched_bytes": 71145,
+        "records_on_hits": 14,
+        "records_on_first_misses": 3,
+        "bytes_on_first_misses": 12555,
+        "true_list_size_to_response_counts": {
+          "0": [
+            0
+          ],
+          "1": [
+            1
+          ],
+          "2": [
+            2
+          ]
+        },
+        "stored_bytes_ratio": 1.0,
+        "fetched_bytes_ratio": 1.7
+      },
+      "padded": {
+        "hits": 10,
+        "lookups": 13,
+        "hit_rate": 0.7692307692307693,
+        "recovered_bytes_match": true,
+        "stored_bytes": 50220,
+        "bytes_on_hits": 167400,
+        "fetched_bytes": 200880,
+        "records_on_hits": 40,
+        "records_on_first_misses": 8,
+        "bytes_on_first_misses": 33480,
+        "true_list_size_to_response_counts": {
+          "0": [
+            0
+          ],
+          "1": [
+            4
+          ],
+          "2": [
+            4
+          ]
+        },
+        "stored_bytes_ratio": 3.0,
+        "fetched_bytes_ratio": 4.8
+      }
+    }
+  },
+  {
+    "continuations_at_shared_prefix": 2,
+    "padding_capacity": 8,
+    "plaintext_record_bytes": 4157,
+    "encrypted_record_bytes": 4185,
+    "configurations": {
+      "dictionary": {
+        "hits": 10,
+        "lookups": 13,
+        "hit_rate": 0.7692307692307693,
+        "recovered_bytes_match": true,
+        "stored_bytes": 16740,
+        "bytes_on_hits": 41850,
+        "fetched_bytes": 41850,
+        "records_on_hits": 10,
+        "records_on_first_misses": 0,
+        "bytes_on_first_misses": 0,
+        "true_list_size_to_response_counts": {},
+        "stored_bytes_ratio": 1.0,
+        "fetched_bytes_ratio": 1.0
+      },
+      "multimap": {
+        "hits": 10,
+        "lookups": 13,
+        "hit_rate": 0.7692307692307693,
+        "recovered_bytes_match": true,
+        "stored_bytes": 16740,
+        "bytes_on_hits": 58590,
+        "fetched_bytes": 71145,
+        "records_on_hits": 14,
+        "records_on_first_misses": 3,
+        "bytes_on_first_misses": 12555,
+        "true_list_size_to_response_counts": {
+          "0": [
+            0
+          ],
+          "1": [
+            1
+          ],
+          "2": [
+            2
+          ]
+        },
+        "stored_bytes_ratio": 1.0,
+        "fetched_bytes_ratio": 1.7
+      },
+      "padded": {
+        "hits": 10,
+        "lookups": 13,
+        "hit_rate": 0.7692307692307693,
+        "recovered_bytes_match": true,
+        "stored_bytes": 100440,
+        "bytes_on_hits": 334800,
+        "fetched_bytes": 401760,
+        "records_on_hits": 80,
+        "records_on_first_misses": 16,
+        "bytes_on_first_misses": 66960,
+        "true_list_size_to_response_counts": {
+          "0": [
+            0
+          ],
+          "1": [
+            8
+          ],
+          "2": [
+            8
+          ]
+        },
+        "stored_bytes_ratio": 6.0,
+        "fetched_bytes_ratio": 9.6
+      }
+    }
+  },
+  {
+    "continuations_at_shared_prefix": 5,
+    "padding_capacity": 5,
+    "plaintext_record_bytes": 4157,
+    "encrypted_record_bytes": 4185,
+    "configurations": {
+      "dictionary": {
+        "hits": 16,
+        "lookups": 19,
+        "hit_rate": 0.8421052631578947,
+        "recovered_bytes_match": true,
+        "stored_bytes": 29295,
+        "bytes_on_hits": 66960,
+        "fetched_bytes": 66960,
+        "records_on_hits": 16,
+        "records_on_first_misses": 0,
+        "bytes_on_first_misses": 0,
+        "true_list_size_to_response_counts": {},
+        "stored_bytes_ratio": 1.0,
+        "fetched_bytes_ratio": 1.0
+      },
+      "multimap": {
+        "hits": 16,
+        "lookups": 19,
+        "hit_rate": 0.8421052631578947,
+        "recovered_bytes_match": true,
+        "stored_bytes": 29295,
+        "bytes_on_hits": 184140,
+        "fetched_bytes": 209250,
+        "records_on_hits": 44,
+        "records_on_first_misses": 6,
+        "bytes_on_first_misses": 25110,
+        "true_list_size_to_response_counts": {
+          "0": [
+            0
+          ],
+          "1": [
+            1
+          ],
+          "5": [
+            5
+          ]
+        },
+        "stored_bytes_ratio": 1.0,
+        "fetched_bytes_ratio": 3.125
+      },
+      "padded": {
+        "hits": 16,
+        "lookups": 19,
+        "hit_rate": 0.8421052631578947,
+        "recovered_bytes_match": true,
+        "stored_bytes": 62775,
+        "bytes_on_hits": 334800,
+        "fetched_bytes": 376650,
+        "records_on_hits": 80,
+        "records_on_first_misses": 10,
+        "bytes_on_first_misses": 41850,
+        "true_list_size_to_response_counts": {
+          "0": [
+            0
+          ],
+          "1": [
+            5
+          ],
+          "5": [
+            5
+          ]
+        },
+        "stored_bytes_ratio": 2.142857,
+        "fetched_bytes_ratio": 5.625
+      }
+    }
+  },
+  {
+    "continuations_at_shared_prefix": 5,
+    "padding_capacity": 8,
+    "plaintext_record_bytes": 4157,
+    "encrypted_record_bytes": 4185,
+    "configurations": {
+      "dictionary": {
+        "hits": 16,
+        "lookups": 19,
+        "hit_rate": 0.8421052631578947,
+        "recovered_bytes_match": true,
+        "stored_bytes": 29295,
+        "bytes_on_hits": 66960,
+        "fetched_bytes": 66960,
+        "records_on_hits": 16,
+        "records_on_first_misses": 0,
+        "bytes_on_first_misses": 0,
+        "true_list_size_to_response_counts": {},
+        "stored_bytes_ratio": 1.0,
+        "fetched_bytes_ratio": 1.0
+      },
+      "multimap": {
+        "hits": 16,
+        "lookups": 19,
+        "hit_rate": 0.8421052631578947,
+        "recovered_bytes_match": true,
+        "stored_bytes": 29295,
+        "bytes_on_hits": 184140,
+        "fetched_bytes": 209250,
+        "records_on_hits": 44,
+        "records_on_first_misses": 6,
+        "bytes_on_first_misses": 25110,
+        "true_list_size_to_response_counts": {
+          "0": [
+            0
+          ],
+          "1": [
+            1
+          ],
+          "5": [
+            5
+          ]
+        },
+        "stored_bytes_ratio": 1.0,
+        "fetched_bytes_ratio": 3.125
+      },
+      "padded": {
+        "hits": 16,
+        "lookups": 19,
+        "hit_rate": 0.8421052631578947,
+        "recovered_bytes_match": true,
+        "stored_bytes": 100440,
+        "bytes_on_hits": 535680,
+        "fetched_bytes": 602640,
+        "records_on_hits": 128,
+        "records_on_first_misses": 16,
+        "bytes_on_first_misses": 66960,
+        "true_list_size_to_response_counts": {
+          "0": [
+            0
+          ],
+          "1": [
+            8
+          ],
+          "5": [
+            8
+          ]
+        },
+        "stored_bytes_ratio": 3.428571,
+        "fetched_bytes_ratio": 9.0
+      }
+    }
+  },
+  {
+    "continuations_at_shared_prefix": 5,
+    "padding_capacity": 10,
+    "plaintext_record_bytes": 4157,
+    "encrypted_record_bytes": 4185,
+    "configurations": {
+      "dictionary": {
+        "hits": 16,
+        "lookups": 19,
+        "hit_rate": 0.8421052631578947,
+        "recovered_bytes_match": true,
+        "stored_bytes": 29295,
+        "bytes_on_hits": 66960,
+        "fetched_bytes": 66960,
+        "records_on_hits": 16,
+        "records_on_first_misses": 0,
+        "bytes_on_first_misses": 0,
+        "true_list_size_to_response_counts": {},
+        "stored_bytes_ratio": 1.0,
+        "fetched_bytes_ratio": 1.0
+      },
+      "multimap": {
+        "hits": 16,
+        "lookups": 19,
+        "hit_rate": 0.8421052631578947,
+        "recovered_bytes_match": true,
+        "stored_bytes": 29295,
+        "bytes_on_hits": 184140,
+        "fetched_bytes": 209250,
+        "records_on_hits": 44,
+        "records_on_first_misses": 6,
+        "bytes_on_first_misses": 25110,
+        "true_list_size_to_response_counts": {
+          "0": [
+            0
+          ],
+          "1": [
+            1
+          ],
+          "5": [
+            5
+          ]
+        },
+        "stored_bytes_ratio": 1.0,
+        "fetched_bytes_ratio": 3.125
+      },
+      "padded": {
+        "hits": 16,
+        "lookups": 19,
+        "hit_rate": 0.8421052631578947,
+        "recovered_bytes_match": true,
+        "stored_bytes": 125550,
+        "bytes_on_hits": 669600,
+        "fetched_bytes": 753300,
+        "records_on_hits": 160,
+        "records_on_first_misses": 20,
+        "bytes_on_first_misses": 83700,
+        "true_list_size_to_response_counts": {
+          "0": [
+            0
+          ],
+          "1": [
+            10
+          ],
+          "5": [
+            10
+          ]
+        },
+        "stored_bytes_ratio": 4.285714,
+        "fetched_bytes_ratio": 11.25
+      }
+    }
+  },
+  {
+    "continuations_at_shared_prefix": 8,
+    "padding_capacity": 8,
+    "plaintext_record_bytes": 4157,
+    "encrypted_record_bytes": 4185,
+    "configurations": {
+      "dictionary": {
+        "hits": 22,
+        "lookups": 25,
+        "hit_rate": 0.88,
+        "recovered_bytes_match": true,
+        "stored_bytes": 41850,
+        "bytes_on_hits": 92070,
+        "fetched_bytes": 92070,
+        "records_on_hits": 22,
+        "records_on_first_misses": 0,
+        "bytes_on_first_misses": 0,
+        "true_list_size_to_response_counts": {},
+        "stored_bytes_ratio": 1.0,
+        "fetched_bytes_ratio": 1.0
+      },
+      "multimap": {
+        "hits": 22,
+        "lookups": 25,
+        "hit_rate": 0.88,
+        "recovered_bytes_match": true,
+        "stored_bytes": 41850,
+        "bytes_on_hits": 385020,
+        "fetched_bytes": 422685,
+        "records_on_hits": 92,
+        "records_on_first_misses": 9,
+        "bytes_on_first_misses": 37665,
+        "true_list_size_to_response_counts": {
+          "0": [
+            0
+          ],
+          "1": [
+            1
+          ],
+          "8": [
+            8
+          ]
+        },
+        "stored_bytes_ratio": 1.0,
+        "fetched_bytes_ratio": 4.590909
+      },
+      "padded": {
+        "hits": 22,
+        "lookups": 25,
+        "hit_rate": 0.88,
+        "recovered_bytes_match": true,
+        "stored_bytes": 100440,
+        "bytes_on_hits": 736560,
+        "fetched_bytes": 803520,
+        "records_on_hits": 176,
+        "records_on_first_misses": 16,
+        "bytes_on_first_misses": 66960,
+        "true_list_size_to_response_counts": {
+          "0": [
+            0
+          ],
+          "1": [
+            8
+          ],
+          "8": [
+            8
+          ]
+        },
+        "stored_bytes_ratio": 2.4,
+        "fetched_bytes_ratio": 8.727273
+      }
+    }
+  },
+  {
+    "continuations_at_shared_prefix": 8,
+    "padding_capacity": 16,
+    "plaintext_record_bytes": 4157,
+    "encrypted_record_bytes": 4185,
+    "configurations": {
+      "dictionary": {
+        "hits": 22,
+        "lookups": 25,
+        "hit_rate": 0.88,
+        "recovered_bytes_match": true,
+        "stored_bytes": 41850,
+        "bytes_on_hits": 92070,
+        "fetched_bytes": 92070,
+        "records_on_hits": 22,
+        "records_on_first_misses": 0,
+        "bytes_on_first_misses": 0,
+        "true_list_size_to_response_counts": {},
+        "stored_bytes_ratio": 1.0,
+        "fetched_bytes_ratio": 1.0
+      },
+      "multimap": {
+        "hits": 22,
+        "lookups": 25,
+        "hit_rate": 0.88,
+        "recovered_bytes_match": true,
+        "stored_bytes": 41850,
+        "bytes_on_hits": 385020,
+        "fetched_bytes": 422685,
+        "records_on_hits": 92,
+        "records_on_first_misses": 9,
+        "bytes_on_first_misses": 37665,
+        "true_list_size_to_response_counts": {
+          "0": [
+            0
+          ],
+          "1": [
+            1
+          ],
+          "8": [
+            8
+          ]
+        },
+        "stored_bytes_ratio": 1.0,
+        "fetched_bytes_ratio": 4.590909
+      },
+      "padded": {
+        "hits": 22,
+        "lookups": 25,
+        "hit_rate": 0.88,
+        "recovered_bytes_match": true,
+        "stored_bytes": 200880,
+        "bytes_on_hits": 1473120,
+        "fetched_bytes": 1607040,
+        "records_on_hits": 352,
+        "records_on_first_misses": 32,
+        "bytes_on_first_misses": 133920,
+        "true_list_size_to_response_counts": {
+          "0": [
+            0
+          ],
+          "1": [
+            16
+          ],
+          "8": [
+            16
+          ]
+        },
+        "stored_bytes_ratio": 4.8,
+        "fetched_bytes_ratio": 17.454545
+      }
+    }
+  }
+]

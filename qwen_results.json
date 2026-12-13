@@ -1,0 +1,89 @@
+{
+  "model": "Qwen/Qwen3-0.6B-MLX-4bit",
+  "revision": "173234aa840d113125e9f2271100ddbaf16c9620",
+  "mlx_lm": "0.32.2",
+  "prefix_ids": [
+    7985,
+    264,
+    2805,
+    3364,
+    911,
+    264
+  ],
+  "suffix_ids": [
+    304,
+    264,
+    13638,
+    13,
+    15106,
+    25
+  ],
+  "encrypted_bytes_stored": 58736202,
+  "continuations": [
+    {
+      "continuation_ids": [
+        38835
+      ],
+      "cached_tokens_reused": 7,
+      "encrypted_bytes_fetched": 58736202,
+      "resumed_ids": [
+        576,
+        38835,
+        374,
+        264,
+        3908,
+        38835,
+        879,
+        6305,
+        304,
+        264
+      ],
+      "full_prefill_ids": [
+        576,
+        38835,
+        374,
+        264,
+        3908,
+        38835,
+        879,
+        6305,
+        304,
+        264
+      ],
+      "match": true
+    },
+    {
+      "continuation_ids": [
+        8251
+      ],
+      "cached_tokens_reused": 7,
+      "encrypted_bytes_fetched": 58736202,
+      "resumed_ids": [
+        576,
+        8251,
+        374,
+        304,
+        264,
+        13638,
+        13,
+        576,
+        8251,
+        374
+      ],
+      "full_prefill_ids": [
+        576,
+        8251,
+        374,
+        304,
+        264,
+        13638,
+        13,
+        576,
+        8251,
+        374
+      ],
+      "match": true
+    }
+  ],
+  "tamper_rejected_before_load": true
+}

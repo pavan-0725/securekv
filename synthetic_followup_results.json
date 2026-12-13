@@ -1,0 +1,146 @@
+{
+  "list_size_histogram": {
+    "1": 24,
+    "4": 6,
+    "16": 1,
+    "32": 2
+  },
+  "capacity": 32,
+  "real_records": 128,
+  "workloads": {
+    "small_list_hot": {
+      "dictionary": {
+        "hits": 513,
+        "lookups": 515,
+        "hit_rate": 0.996116504854369,
+        "recovered_bytes_match": true,
+        "stored_bytes": 535680,
+        "bytes_on_hits": 2146905,
+        "fetched_bytes": 2146905,
+        "records_on_hits": 513,
+        "records_on_first_misses": 0,
+        "bytes_on_first_misses": 0,
+        "true_list_size_to_response_counts": {}
+      },
+      "multimap": {
+        "hits": 513,
+        "lookups": 515,
+        "hit_rate": 0.996116504854369,
+        "recovered_bytes_match": true,
+        "stored_bytes": 535680,
+        "bytes_on_hits": 35756640,
+        "fetched_bytes": 35894745,
+        "records_on_hits": 8544,
+        "records_on_first_misses": 33,
+        "bytes_on_first_misses": 138105,
+        "true_list_size_to_response_counts": {
+          "1": [
+            1
+          ],
+          "4": [
+            4
+          ],
+          "16": [
+            16
+          ],
+          "32": [
+            32
+          ]
+        }
+      },
+      "padded": {
+        "hits": 513,
+        "lookups": 515,
+        "hit_rate": 0.996116504854369,
+        "recovered_bytes_match": true,
+        "stored_bytes": 4419360,
+        "bytes_on_hits": 68700960,
+        "fetched_bytes": 68968800,
+        "records_on_hits": 16416,
+        "records_on_first_misses": 64,
+        "bytes_on_first_misses": 267840,
+        "true_list_size_to_response_counts": {
+          "1": [
+            32
+          ],
+          "4": [
+            32
+          ],
+          "16": [
+            32
+          ],
+          "32": [
+            32
+          ]
+        }
+      }
+    },
+    "large_list_hot": {
+      "dictionary": {
+        "hits": 513,
+        "lookups": 515,
+        "hit_rate": 0.996116504854369,
+        "recovered_bytes_match": true,
+        "stored_bytes": 535680,
+        "bytes_on_hits": 2146905,
+        "fetched_bytes": 2146905,
+        "records_on_hits": 513,
+        "records_on_first_misses": 0,
+        "bytes_on_first_misses": 0,
+        "true_list_size_to_response_counts": {}
+      },
+      "multimap": {
+        "hits": 513,
+        "lookups": 515,
+        "hit_rate": 0.996116504854369,
+        "recovered_bytes_match": true,
+        "stored_bytes": 535680,
+        "bytes_on_hits": 64817280,
+        "fetched_bytes": 65085120,
+        "records_on_hits": 15488,
+        "records_on_first_misses": 64,
+        "bytes_on_first_misses": 267840,
+        "true_list_size_to_response_counts": {
+          "1": [
+            1
+          ],
+          "4": [
+            4
+          ],
+          "16": [
+            16
+          ],
+          "32": [
+            32
+          ]
+        }
+      },
+      "padded": {
+        "hits": 513,
+        "lookups": 515,
+        "hit_rate": 0.996116504854369,
+        "recovered_bytes_match": true,
+        "stored_bytes": 4419360,
+        "bytes_on_hits": 68700960,
+        "fetched_bytes": 68968800,
+        "records_on_hits": 16416,
+        "records_on_first_misses": 64,
+        "bytes_on_first_misses": 267840,
+        "true_list_size_to_response_counts": {
+          "1": [
+            32
+          ],
+          "4": [
+            32
+          ],
+          "16": [
+            32
+          ],
+          "32": [
+            32
+          ]
+        }
+      }
+    }
+  }
+}

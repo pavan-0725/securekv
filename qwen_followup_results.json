@@ -1,0 +1,819 @@
+{
+  "model": "Qwen/Qwen3-0.6B-MLX-4bit",
+  "revision": "173234aa840d113125e9f2271100ddbaf16c9620",
+  "mlx_lm": "0.32.2",
+  "results": [
+    {
+      "cached_tokens": 32,
+      "encrypted_bytes_stored": 58736202,
+      "comparisons": [
+        {
+          "continuation_ids": [
+            38835
+          ],
+          "suffix_ids": [
+            13
+          ],
+          "resumed_ids": [
+            576,
+            3364,
+            1265,
+            2924,
+            279,
+            2701,
+            5424,
+            25,
+            220,
+            16
+          ],
+          "full_prefill_ids": [
+            576,
+            3364,
+            1265,
+            2924,
+            279,
+            2701,
+            5424,
+            25,
+            220,
+            16
+          ],
+          "match": true,
+          "restored_snapshot_bytes_match": true,
+          "encrypted_bytes_fetched": 58736202
+        },
+        {
+          "continuation_ids": [
+            38835
+          ],
+          "suffix_ids": [
+            429,
+            6305,
+            304,
+            264,
+            13638,
+            3143,
+            264,
+            14796,
+            13,
+            18597,
+            979,
+            279,
+            9864,
+            61567,
+            705,
+            323,
+            34771,
+            429,
+            279,
+            8849,
+            374,
+            9761,
+            304,
+            7722,
+            11794,
+            13,
+            15106,
+            25
+          ],
+          "resumed_ids": [
+            576,
+            38835,
+            61567,
+            705,
+            304,
+            279,
+            13638,
+            13,
+            576,
+            38835
+          ],
+          "full_prefill_ids": [
+            576,
+            38835,
+            61567,
+            705,
+            304,
+            279,
+            13638,
+            13,
+            576,
+            38835
+          ],
+          "match": true,
+          "restored_snapshot_bytes_match": true,
+          "encrypted_bytes_fetched": 58736202
+        },
+        {
+          "continuation_ids": [
+            8251
+          ],
+          "suffix_ids": [
+            13
+          ],
+          "resumed_ids": [
+            576,
+            3364,
+            1265,
+            2924,
+            279,
+            2701,
+            5424,
+            25,
+            220,
+            16
+          ],
+          "full_prefill_ids": [
+            576,
+            3364,
+            1265,
+            2924,
+            279,
+            2701,
+            5424,
+            25,
+            220,
+            16
+          ],
+          "match": true,
+          "restored_snapshot_bytes_match": true,
+          "encrypted_bytes_fetched": 58736202
+        },
+        {
+          "continuation_ids": [
+            8251
+          ],
+          "suffix_ids": [
+            429,
+            6305,
+            304,
+            264,
+            13638,
+            3143,
+            264,
+            14796,
+            13,
+            18597,
+            979,
+            279,
+            9864,
+            61567,
+            705,
+            323,
+            34771,
+            429,
+            279,
+            8849,
+            374,
+            9761,
+            304,
+            7722,
+            11794,
+            13,
+            15106,
+            25
+          ],
+          "resumed_ids": [
+            576,
+            8251,
+            374,
+            6941,
+            3984,
+            1064,
+            13,
+            576,
+            3364,
+            374
+          ],
+          "full_prefill_ids": [
+            576,
+            8251,
+            374,
+            6941,
+            3984,
+            1064,
+            13,
+            576,
+            3364,
+            374
+          ],
+          "match": true,
+          "restored_snapshot_bytes_match": true,
+          "encrypted_bytes_fetched": 58736202
+        }
+      ]
+    },
+    {
+      "cached_tokens": 128,
+      "encrypted_bytes_stored": 58736202,
+      "comparisons": [
+        {
+          "continuation_ids": [
+            38835
+          ],
+          "suffix_ids": [
+            13
+          ],
+          "resumed_ids": [
+            576,
+            3364,
+            1265,
+            2924,
+            279,
+            2701,
+            5424,
+            25,
+            220,
+            16
+          ],
+          "full_prefill_ids": [
+            576,
+            3364,
+            1265,
+            2924,
+            279,
+            2701,
+            5424,
+            25,
+            220,
+            16
+          ],
+          "match": true,
+          "restored_snapshot_bytes_match": true,
+          "encrypted_bytes_fetched": 58736202
+        },
+        {
+          "continuation_ids": [
+            38835
+          ],
+          "suffix_ids": [
+            429,
+            6305,
+            304,
+            264,
+            13638,
+            3143,
+            264,
+            14796,
+            13,
+            18597,
+            979,
+            279,
+            9864,
+            61567,
+            705,
+            323,
+            34771,
+            429,
+            279,
+            8849,
+            374,
+            9761,
+            304,
+            7722,
+            11794,
+            13,
+            15106,
+            25
+          ],
+          "resumed_ids": [
+            330,
+            785,
+            38835,
+            38726,
+            705,
+            4124,
+            11,
+            323,
+            438,
+            566
+          ],
+          "full_prefill_ids": [
+            330,
+            785,
+            38835,
+            38726,
+            705,
+            4124,
+            11,
+            323,
+            438,
+            566
+          ],
+          "match": true,
+          "restored_snapshot_bytes_match": true,
+          "encrypted_bytes_fetched": 58736202
+        },
+        {
+          "continuation_ids": [
+            8251
+          ],
+          "suffix_ids": [
+            13
+          ],
+          "resumed_ids": [
+            576,
+            3364,
+            1265,
+            2924,
+            279,
+            2701,
+            5424,
+            25,
+            220,
+            16
+          ],
+          "full_prefill_ids": [
+            576,
+            3364,
+            1265,
+            2924,
+            279,
+            2701,
+            5424,
+            25,
+            220,
+            16
+          ],
+          "match": true,
+          "restored_snapshot_bytes_match": true,
+          "encrypted_bytes_fetched": 58736202
+        },
+        {
+          "continuation_ids": [
+            8251
+          ],
+          "suffix_ids": [
+            429,
+            6305,
+            304,
+            264,
+            13638,
+            3143,
+            264,
+            14796,
+            13,
+            18597,
+            979,
+            279,
+            9864,
+            61567,
+            705,
+            323,
+            34771,
+            429,
+            279,
+            8849,
+            374,
+            9761,
+            304,
+            7722,
+            11794,
+            13,
+            15106,
+            25
+          ],
+          "resumed_ids": [
+            330,
+            785,
+            8251,
+            38726,
+            705,
+            304,
+            279,
+            13638,
+            13,
+            576
+          ],
+          "full_prefill_ids": [
+            330,
+            785,
+            8251,
+            38726,
+            705,
+            304,
+            279,
+            13638,
+            13,
+            576
+          ],
+          "match": true,
+          "restored_snapshot_bytes_match": true,
+          "encrypted_bytes_fetched": 58736202
+        }
+      ]
+    },
+    {
+      "cached_tokens": 256,
+      "encrypted_bytes_stored": 58736202,
+      "comparisons": [
+        {
+          "continuation_ids": [
+            38835
+          ],
+          "suffix_ids": [
+            13
+          ],
+          "resumed_ids": [
+            576,
+            3364,
+            1265,
+            2924,
+            279,
+            2701,
+            5424,
+            25,
+            220,
+            16
+          ],
+          "full_prefill_ids": [
+            576,
+            3364,
+            1265,
+            2924,
+            279,
+            2701,
+            5424,
+            25,
+            220,
+            16
+          ],
+          "match": true,
+          "restored_snapshot_bytes_match": true,
+          "encrypted_bytes_fetched": 58736202
+        },
+        {
+          "continuation_ids": [
+            38835
+          ],
+          "suffix_ids": [
+            429,
+            6305,
+            304,
+            264,
+            13638,
+            3143,
+            264,
+            14796,
+            13,
+            18597,
+            979,
+            279,
+            9864,
+            61567,
+            705,
+            323,
+            34771,
+            429,
+            279,
+            8849,
+            374,
+            9761,
+            304,
+            7722,
+            11794,
+            13,
+            15106,
+            25
+          ],
+          "resumed_ids": [
+            330,
+            785,
+            38835,
+            38726,
+            705,
+            4124,
+            304,
+            279,
+            6556,
+            11
+          ],
+          "full_prefill_ids": [
+            330,
+            785,
+            38835,
+            38726,
+            705,
+            4124,
+            304,
+            279,
+            6556,
+            11
+          ],
+          "match": true,
+          "restored_snapshot_bytes_match": true,
+          "encrypted_bytes_fetched": 58736202
+        },
+        {
+          "continuation_ids": [
+            8251
+          ],
+          "suffix_ids": [
+            13
+          ],
+          "resumed_ids": [
+            576,
+            3364,
+            1265,
+            2924,
+            279,
+            2701,
+            5424,
+            25,
+            220,
+            16
+          ],
+          "full_prefill_ids": [
+            576,
+            3364,
+            1265,
+            2924,
+            279,
+            2701,
+            5424,
+            25,
+            220,
+            16
+          ],
+          "match": true,
+          "restored_snapshot_bytes_match": true,
+          "encrypted_bytes_fetched": 58736202
+        },
+        {
+          "continuation_ids": [
+            8251
+          ],
+          "suffix_ids": [
+            429,
+            6305,
+            304,
+            264,
+            13638,
+            3143,
+            264,
+            14796,
+            13,
+            18597,
+            979,
+            279,
+            9864,
+            61567,
+            705,
+            323,
+            34771,
+            429,
+            279,
+            8849,
+            374,
+            9761,
+            304,
+            7722,
+            11794,
+            13,
+            15106,
+            25
+          ],
+          "resumed_ids": [
+            330,
+            785,
+            8251,
+            38726,
+            705,
+            304,
+            279,
+            13638,
+            3143,
+            279
+          ],
+          "full_prefill_ids": [
+            330,
+            785,
+            8251,
+            38726,
+            705,
+            4124,
+            304,
+            279,
+            6556,
+            11
+          ],
+          "match": false,
+          "restored_snapshot_bytes_match": true,
+          "encrypted_bytes_fetched": 58736202,
+          "in_memory_split_prefill_ids": [
+            330,
+            785,
+            8251,
+            38726,
+            705,
+            304,
+            279,
+            13638,
+            3143,
+            279
+          ]
+        }
+      ]
+    },
+    {
+      "cached_tokens": 512,
+      "encrypted_bytes_stored": 117456518,
+      "comparisons": [
+        {
+          "continuation_ids": [
+            38835
+          ],
+          "suffix_ids": [
+            13
+          ],
+          "resumed_ids": [
+            576,
+            3364,
+            1265,
+            2924,
+            279,
+            2701,
+            5424,
+            25,
+            220,
+            16
+          ],
+          "full_prefill_ids": [
+            576,
+            3364,
+            1265,
+            2924,
+            279,
+            2701,
+            5424,
+            25,
+            220,
+            16
+          ],
+          "match": true,
+          "restored_snapshot_bytes_match": true,
+          "encrypted_bytes_fetched": 117456518
+        },
+        {
+          "continuation_ids": [
+            38835
+          ],
+          "suffix_ids": [
+            429,
+            6305,
+            304,
+            264,
+            13638,
+            3143,
+            264,
+            14796,
+            13,
+            18597,
+            979,
+            279,
+            9864,
+            61567,
+            705,
+            323,
+            34771,
+            429,
+            279,
+            8849,
+            374,
+            9761,
+            304,
+            7722,
+            11794,
+            13,
+            15106,
+            25
+          ],
+          "resumed_ids": [
+            330,
+            785,
+            38835,
+            38726,
+            705,
+            4124,
+            304,
+            279,
+            6556,
+            11
+          ],
+          "full_prefill_ids": [
+            330,
+            785,
+            38835,
+            38726,
+            705,
+            4124,
+            304,
+            279,
+            6556,
+            11
+          ],
+          "match": true,
+          "restored_snapshot_bytes_match": true,
+          "encrypted_bytes_fetched": 117456518
+        },
+        {
+          "continuation_ids": [
+            8251
+          ],
+          "suffix_ids": [
+            13
+          ],
+          "resumed_ids": [
+            576,
+            3364,
+            1265,
+            2924,
+            279,
+            2701,
+            5424,
+            25,
+            220,
+            16
+          ],
+          "full_prefill_ids": [
+            576,
+            3364,
+            1265,
+            2924,
+            279,
+            2701,
+            5424,
+            25,
+            220,
+            16
+          ],
+          "match": true,
+          "restored_snapshot_bytes_match": true,
+          "encrypted_bytes_fetched": 117456518
+        },
+        {
+          "continuation_ids": [
+            8251
+          ],
+          "suffix_ids": [
+            429,
+            6305,
+            304,
+            264,
+            13638,
+            3143,
+            264,
+            14796,
+            13,
+            18597,
+            979,
+            279,
+            9864,
+            61567,
+            705,
+            323,
+            34771,
+            429,
+            279,
+            8849,
+            374,
+            9761,
+            304,
+            7722,
+            11794,
+            13,
+            15106,
+            25
+          ],
+          "resumed_ids": [
+            330,
+            785,
+            8251,
+            38726,
+            705,
+            4124,
+            304,
+            279,
+            6556,
+            11
+          ],
+          "full_prefill_ids": [
+            330,
+            785,
+            8251,
+            38726,
+            705,
+            4124,
+            304,
+            279,
+            6556,
+            11
+          ],
+          "match": true,
+          "restored_snapshot_bytes_match": true,
+          "encrypted_bytes_fetched": 117456518
+        }
+      ]
+    }
+  ]
+}

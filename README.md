@@ -1,7 +1,7 @@
 # SecureKV
 
 Implementation of the CS 666 proposal *SecureKV: Protecting LLM KV caches with
-encrypted multimaps* (`SecureKV_Overleaf.pdf`). It implements Pi_bas from
+encrypted multimaps*. It implements Pi_bas from
 Cash et al. (NDSS 2014, Fig. 2) unchanged, with the instantiation of Section 4.5.
 
 ## Setup

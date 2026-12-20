@@ -1,0 +1,25 @@
+\begin{tabular}{rlrrr}
+\toprule
+$k$ & Configuration & Cache hit rate & Correct states recovered & Cache misses \\
+\midrule
+1 & Encrypted dictionary & 0.833 & 5/5 & 1 \\
+1 & Encrypted multimap & 0.833 & 5/5 & 1 \\
+1 & Padded, $P = 1$ & 0.833 & 5/5 & 1 \\
+1 & Padded, $P = 2$ & 0.833 & 5/5 & 1 \\
+\midrule
+2 & Encrypted dictionary & 0.833 & 15/15 & 3 \\
+2 & Encrypted multimap & 0.833 & 15/15 & 3 \\
+2 & Padded, $P = 2$ & 0.833 & 15/15 & 3 \\
+2 & Padded, $P = 4$ & 0.833 & 15/15 & 3 \\
+\midrule
+4 & Encrypted dictionary & 0.833 & 55/55 & 11 \\
+4 & Encrypted multimap & 0.833 & 55/55 & 11 \\
+4 & Padded, $P = 4$ & 0.833 & 55/55 & 11 \\
+4 & Padded, $P = 8$ & 0.833 & 55/55 & 11 \\
+\midrule
+8 & Encrypted dictionary & 0.833 & 120/120 & 24 \\
+8 & Encrypted multimap & 0.833 & 120/120 & 24 \\
+8 & Padded, $P = 7$ & 0.833 & 120/120 & 24 \\
+8 & Padded, $P = 14$ & 0.833 & 120/120 & 24 \\
+\bottomrule
+\end{tabular}

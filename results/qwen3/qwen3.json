@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "model": "Qwen/Qwen3-0.6B-MLX-4bit",
+    "mlx_lm": "0.32.2",
+    "mlx": "0.32.5",
+    "prefix_tokens": 26,
+    "block_tokens": 17,
+    "kv_bytes_per_token": [
+      682977.4883720931,
+      682977.4883720931
+    ]
+  },
+  "rows": [
+    {
+      "continuation": "b1",
+      "tokens_reused": 43,
+      "suffix_tokens": 6,
+      "matching": 10,
+      "generated_cached": [
+        576,
+        5458,
+        374,
+        264,
+        1550,
+        2906,
+        5458,
+        13,
+        576,
+        5458
+      ],
+      "generated_full": [
+        576,
+        5458,
+        374,
+        264,
+        1550,
+        2906,
+        5458,
+        13,
+        576,
+        5458
+      ],
+      "text_cached": " The student is a high school student. The student",
+      "text_full": " The student is a high school student. The student",
+      "snapshot_bytes": 29368032,
+      "bytes_stored": 58736458,
+      "bytes_fetched": 58736458,
+      "response_volume": 2,
+      "tamper_rejected": true
+    },
+    {
+      "continuation": "b2",
+      "tokens_reused": 43,
+      "suffix_tokens": 6,
+      "matching": 10,
+      "generated_cached": [
+        576,
+        4226,
+        1265,
+        387,
+        304,
+        8453,
+        13,
+        576,
+        4226,
+        1265
+      ],
+      "generated_full": [
+        576,
+        4226,
+        1265,
+        387,
+        304,
+        8453,
+        13,
+        576,
+        4226,
+        1265
+      ],
+      "text_cached": " The answer should be in Chinese. The answer should",
+      "text_full": " The answer should be in Chinese. The answer should",
+      "snapshot_bytes": 29368032,
+      "bytes_stored": 58736458,
+      "bytes_fetched": 58736458,
+      "response_volume": 2,
+      "tamper_rejected": true
+    }
+  ]
+}

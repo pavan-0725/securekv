@@ -1,0 +1,25 @@
+\begin{tabular}{rlrrrl}
+\toprule
+$k$ & Configuration & Min & Mean & Max & Distinct volumes \\
+\midrule
+1 & Encrypted dictionary & 0 & 0.83 & 1 & 0, 1 \\
+1 & Encrypted multimap & 1 & 1.00 & 1 & 1 \\
+1 & Padded, $P = 1$ & 1 & 1.00 & 1 & 1 \\
+1 & Padded, $P = 2$ & 2 & 2.00 & 2 & 2 \\
+\midrule
+2 & Encrypted dictionary & 0 & 0.83 & 1 & 0, 1 \\
+2 & Encrypted multimap & 1 & 1.56 & 2 & 1, 2 \\
+2 & Padded, $P = 2$ & 2 & 2.00 & 2 & 2 \\
+2 & Padded, $P = 4$ & 4 & 4.00 & 4 & 4 \\
+\midrule
+4 & Encrypted dictionary & 0 & 0.83 & 1 & 0, 1 \\
+4 & Encrypted multimap & 1 & 2.64 & 4 & 1, 2, 3, 4 \\
+4 & Padded, $P = 4$ & 4 & 4.00 & 4 & 4 \\
+4 & Padded, $P = 8$ & 8 & 8.00 & 8 & 8 \\
+\midrule
+8 & Encrypted dictionary & 0 & 0.83 & 1 & 0, 1 \\
+8 & Encrypted multimap & 1 & 5.43 & 7 & 7 values \\
+8 & Padded, $P = 7$ & 7 & 7.00 & 7 & 7 \\
+8 & Padded, $P = 14$ & 14 & 14.00 & 14 & 14 \\
+\bottomrule
+\end{tabular}

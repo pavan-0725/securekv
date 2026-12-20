@@ -1,0 +1,453 @@
+{
+  "params": {
+    "ks": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "h": 3,
+    "B": 16,
+    "kv_bytes_per_token": 114688,
+    "queries": 24,
+    "seed": 666
+  },
+  "kv_bytes_per_block": 1835008,
+  "results": {
+    "1": [
+      {
+        "mode": "dictionary",
+        "P": null,
+        "records": 3,
+        "bytes_stored": 5505603,
+        "bytes_uploaded": 5505603,
+        "bytes_transferred": 9176229,
+        "records_fetched": 5,
+        "blocks_requested": 6,
+        "hits": 5,
+        "correct": 5,
+        "misses": 1,
+        "hit_rate": 0.8333333333333334,
+        "volume_min": 0,
+        "volume_max": 1,
+        "volume_mean": 0.8333333333333334,
+        "volume_distinct": [
+          0,
+          1
+        ],
+        "formula_eq7_ok": true,
+        "setup_s": 0.037270208000336424,
+        "query_s": 0.0049526250004419126,
+        "rejected": 0,
+        "missing": 0
+      },
+      {
+        "mode": "multimap",
+        "P": null,
+        "records": 3,
+        "bytes_stored": 5505603,
+        "bytes_uploaded": 5505603,
+        "bytes_transferred": 11011398,
+        "records_fetched": 6,
+        "blocks_requested": 6,
+        "hits": 5,
+        "correct": 5,
+        "misses": 1,
+        "hit_rate": 0.8333333333333334,
+        "volume_min": 1,
+        "volume_max": 1,
+        "volume_mean": 1,
+        "volume_distinct": [
+          1
+        ],
+        "formula_eq7_ok": true,
+        "setup_s": 0.0034203750001324806,
+        "query_s": 0.005092625000543194,
+        "rejected": 0,
+        "missing": 0
+      },
+      {
+        "mode": "padded",
+        "P": 1,
+        "records": 3,
+        "bytes_stored": 5505603,
+        "bytes_uploaded": 5505603,
+        "bytes_transferred": 11011398,
+        "records_fetched": 6,
+        "blocks_requested": 6,
+        "hits": 5,
+        "correct": 5,
+        "misses": 1,
+        "hit_rate": 0.8333333333333334,
+        "volume_min": 1,
+        "volume_max": 1,
+        "volume_mean": 1,
+        "volume_distinct": [
+          1
+        ],
+        "formula_eq7_ok": true,
+        "setup_s": 0.0026108330002898583,
+        "query_s": 0.008774833999268594,
+        "rejected": 0,
+        "missing": 0
+      },
+      {
+        "mode": "padded",
+        "P": 2,
+        "records": 6,
+        "bytes_stored": 11011206,
+        "bytes_uploaded": 11011206,
+        "bytes_transferred": 22022412,
+        "records_fetched": 12,
+        "blocks_requested": 6,
+        "hits": 5,
+        "correct": 5,
+        "misses": 1,
+        "hit_rate": 0.8333333333333334,
+        "volume_min": 2,
+        "volume_max": 2,
+        "volume_mean": 2,
+        "volume_distinct": [
+          2
+        ],
+        "formula_eq7_ok": true,
+        "setup_s": 0.03035995800019009,
+        "query_s": 0.00912879099996644,
+        "rejected": 0,
+        "missing": 0
+      }
+    ],
+    "2": [
+      {
+        "mode": "dictionary",
+        "P": null,
+        "records": 7,
+        "bytes_stored": 12846407,
+        "bytes_uploaded": 12846407,
+        "bytes_transferred": 27528687,
+        "records_fetched": 15,
+        "blocks_requested": 18,
+        "hits": 15,
+        "correct": 15,
+        "misses": 3,
+        "hit_rate": 0.8333333333333334,
+        "volume_min": 0,
+        "volume_max": 1,
+        "volume_mean": 0.8333333333333334,
+        "volume_distinct": [
+          0,
+          1
+        ],
+        "formula_eq7_ok": true,
+        "setup_s": 0.012837249998483458,
+        "query_s": 0.015031040999019751,
+        "rejected": 0,
+        "missing": 0
+      },
+      {
+        "mode": "multimap",
+        "P": null,
+        "records": 7,
+        "bytes_stored": 12846407,
+        "bytes_uploaded": 12846407,
+        "bytes_transferred": 51385884,
+        "records_fetched": 28,
+        "blocks_requested": 18,
+        "hits": 15,
+        "correct": 15,
+        "misses": 3,
+        "hit_rate": 0.8333333333333334,
+        "volume_min": 1,
+        "volume_max": 2,
+        "volume_mean": 1.5555555555555556,
+        "volume_distinct": [
+          1,
+          2
+        ],
+        "formula_eq7_ok": true,
+        "setup_s": 0.009203249999700347,
+        "query_s": 0.022540500000104657,
+        "rejected": 0,
+        "missing": 0
+      },
+      {
+        "mode": "padded",
+        "P": 2,
+        "records": 10,
+        "bytes_stored": 18352010,
+        "bytes_uploaded": 18352010,
+        "bytes_transferred": 66067236,
+        "records_fetched": 36,
+        "blocks_requested": 18,
+        "hits": 15,
+        "correct": 15,
+        "misses": 3,
+        "hit_rate": 0.8333333333333334,
+        "volume_min": 2,
+        "volume_max": 2,
+        "volume_mean": 2,
+        "volume_distinct": [
+          2
+        ],
+        "formula_eq7_ok": true,
+        "setup_s": 0.03353195799900277,
+        "query_s": 0.027595166000537574,
+        "rejected": 0,
+        "missing": 0
+      },
+      {
+        "mode": "padded",
+        "P": 4,
+        "records": 20,
+        "bytes_stored": 36704020,
+        "bytes_uploaded": 36704020,
+        "bytes_transferred": 132133320,
+        "records_fetched": 72,
+        "blocks_requested": 18,
+        "hits": 15,
+        "correct": 15,
+        "misses": 3,
+        "hit_rate": 0.8333333333333334,
+        "volume_min": 4,
+        "volume_max": 4,
+        "volume_mean": 4,
+        "volume_distinct": [
+          4
+        ],
+        "formula_eq7_ok": true,
+        "setup_s": 0.11667908299932606,
+        "query_s": 0.05318016599994735,
+        "rejected": 0,
+        "missing": 0
+      }
+    ],
+    "4": [
+      {
+        "mode": "dictionary",
+        "P": null,
+        "records": 22,
+        "bytes_stored": 40374422,
+        "bytes_uploaded": 40374422,
+        "bytes_transferred": 100938519,
+        "records_fetched": 55,
+        "blocks_requested": 66,
+        "hits": 55,
+        "correct": 55,
+        "misses": 11,
+        "hit_rate": 0.8333333333333334,
+        "volume_min": 0,
+        "volume_max": 1,
+        "volume_mean": 0.8333333333333334,
+        "volume_distinct": [
+          0,
+          1
+        ],
+        "formula_eq7_ok": true,
+        "setup_s": 0.026377916999990703,
+        "query_s": 0.05001537499992992,
+        "rejected": 0,
+        "missing": 0
+      },
+      {
+        "mode": "multimap",
+        "P": null,
+        "records": 22,
+        "bytes_stored": 40374422,
+        "bytes_uploaded": 40374422,
+        "bytes_transferred": 319323630,
+        "records_fetched": 174,
+        "blocks_requested": 66,
+        "hits": 55,
+        "correct": 55,
+        "misses": 11,
+        "hit_rate": 0.8333333333333334,
+        "volume_min": 1,
+        "volume_max": 4,
+        "volume_mean": 2.6363636363636362,
+        "volume_distinct": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "formula_eq7_ok": true,
+        "setup_s": 0.02272179200008395,
+        "query_s": 0.1371701670013863,
+        "rejected": 0,
+        "missing": 0
+      },
+      {
+        "mode": "padded",
+        "P": 4,
+        "records": 48,
+        "bytes_stored": 88089648,
+        "bytes_uploaded": 88089648,
+        "bytes_transferred": 484488840,
+        "records_fetched": 264,
+        "blocks_requested": 66,
+        "hits": 55,
+        "correct": 55,
+        "misses": 11,
+        "hit_rate": 0.8333333333333334,
+        "volume_min": 4,
+        "volume_max": 4,
+        "volume_mean": 4,
+        "volume_distinct": [
+          4
+        ],
+        "formula_eq7_ok": true,
+        "setup_s": 0.2739648750011838,
+        "query_s": 0.20741949999865028,
+        "rejected": 0,
+        "missing": 0
+      },
+      {
+        "mode": "padded",
+        "P": 8,
+        "records": 96,
+        "bytes_stored": 176179296,
+        "bytes_uploaded": 176179296,
+        "bytes_transferred": 968973456,
+        "records_fetched": 528,
+        "blocks_requested": 66,
+        "hits": 55,
+        "correct": 55,
+        "misses": 11,
+        "hit_rate": 0.8333333333333334,
+        "volume_min": 8,
+        "volume_max": 8,
+        "volume_mean": 8,
+        "volume_distinct": [
+          8
+        ],
+        "formula_eq7_ok": true,
+        "setup_s": 0.6287423330013553,
+        "query_s": 0.3380947500008915,
+        "rejected": 0,
+        "missing": 0
+      }
+    ],
+    "8": [
+      {
+        "mode": "dictionary",
+        "P": null,
+        "records": 116,
+        "bytes_stored": 212883316,
+        "bytes_uploaded": 212883316,
+        "bytes_transferred": 220229496,
+        "records_fetched": 120,
+        "blocks_requested": 144,
+        "hits": 120,
+        "correct": 120,
+        "misses": 24,
+        "hit_rate": 0.8333333333333334,
+        "volume_min": 0,
+        "volume_max": 1,
+        "volume_mean": 0.8333333333333334,
+        "volume_distinct": [
+          0,
+          1
+        ],
+        "formula_eq7_ok": true,
+        "setup_s": 0.1816799579992221,
+        "query_s": 0.1111774590008281,
+        "rejected": 0,
+        "missing": 0
+      },
+      {
+        "mode": "multimap",
+        "P": null,
+        "records": 116,
+        "bytes_stored": 212883316,
+        "bytes_uploaded": 212883316,
+        "bytes_transferred": 1435111374,
+        "records_fetched": 782,
+        "blocks_requested": 144,
+        "hits": 120,
+        "correct": 120,
+        "misses": 24,
+        "hit_rate": 0.8333333333333334,
+        "volume_min": 1,
+        "volume_max": 7,
+        "volume_mean": 5.430555555555555,
+        "volume_distinct": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "formula_eq7_ok": true,
+        "setup_s": 0.14014087499890593,
+        "query_s": 0.5708695000012085,
+        "rejected": 0,
+        "missing": 0
+      },
+      {
+        "mode": "padded",
+        "P": 7,
+        "records": 203,
+        "bytes_stored": 372545803,
+        "bytes_uploaded": 372545803,
+        "bytes_transferred": 1849859568,
+        "records_fetched": 1008,
+        "blocks_requested": 144,
+        "hits": 120,
+        "correct": 120,
+        "misses": 24,
+        "hit_rate": 0.8333333333333334,
+        "volume_min": 7,
+        "volume_max": 7,
+        "volume_mean": 7,
+        "volume_distinct": [
+          7
+        ],
+        "formula_eq7_ok": true,
+        "setup_s": 1.068439208998825,
+        "query_s": 0.763175541000237,
+        "rejected": 0,
+        "missing": 0
+      },
+      {
+        "mode": "padded",
+        "P": 14,
+        "records": 406,
+        "bytes_stored": 745091606,
+        "bytes_uploaded": 745091606,
+        "bytes_transferred": 3699709920,
+        "records_fetched": 2016,
+        "blocks_requested": 144,
+        "hits": 120,
+        "correct": 120,
+        "misses": 24,
+        "hit_rate": 0.8333333333333334,
+        "volume_min": 14,
+        "volume_max": 14,
+        "volume_mean": 14,
+        "volume_distinct": [
+          14
+        ],
+        "formula_eq7_ok": true,
+        "setup_s": 2.4018137920011213,
+        "query_s": 1.490750000000844,
+        "rejected": 0,
+        "missing": 0
+      }
+    ]
+  },
+  "tamper": {
+    "modified": {
+      "served": false,
+      "rejected": 3
+    },
+    "misplaced": {
+      "rejected": 2
+    },
+    "missing": {
+      "served": false,
+      "missing": 3
+    }
+  }
+}
